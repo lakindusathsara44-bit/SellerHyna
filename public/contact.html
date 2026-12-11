@@ -42,6 +42,16 @@
     .action{display:flex;align-items:center;justify-content:space-between;margin-top:27px;padding-top:16px;border-top:1px solid #292929;color:#fff;font-size:12px}
     .arrow{font-size:18px;transition:transform .2s}.contact:hover .arrow{transform:translate(3px,-3px)}
     footer{display:flex;justify-content:space-between;gap:12px;color:#666;font-size:11px;letter-spacing:.04em}
+
+    @keyframes homeFadeUp{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:translateY(0)}}
+    @keyframes homeFadeIn{from{opacity:0}to{opacity:1}}
+    header{animation:homeFadeUp .8s cubic-bezier(.16,1,.3,1) .1s both}
+    main .eyebrow{animation:homeFadeUp .8s cubic-bezier(.16,1,.3,1) .25s both}
+    main h1{animation:homeFadeUp .8s cubic-bezier(.16,1,.3,1) .4s both}
+    main .intro{animation:homeFadeUp .8s cubic-bezier(.16,1,.3,1) .55s both}
+    .contact:first-child{animation:homeFadeUp .8s cubic-bezier(.16,1,.3,1) .7s both}
+    .contact:last-child{animation:homeFadeUp .8s cubic-bezier(.16,1,.3,1) .85s both}
+    footer{animation:homeFadeIn .9s ease 1s both}
     @media(max-width:1050px){.page-nav{display:none}.menu-mobile{display:block}}
     @media(max-width:600px){.shell{padding:22px 18px 28px}main{padding:66px 0}.contacts{grid-template-columns:1fr}.contact{padding:22px}footer{flex-direction:column}}
     @media(prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important}}
