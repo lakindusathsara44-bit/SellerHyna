@@ -106,7 +106,7 @@ export default function App() {
               title="Contact VS Interactive"
               className="block shrink-0 whitespace-nowrap px-3 sm:px-5 py-2.5 bg-white text-black text-xs sm:text-sm hover:bg-white/90 btn-cut"
             >
-              Contact
+              Contact Us
             </a>
           </div>
         </nav>
