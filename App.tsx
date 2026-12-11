@@ -1,7 +1,7 @@
 import type { CSSProperties } from 'react';
 import { ArrowRight } from 'lucide-react';
 
-const BRAND = 'VS Interactive';
+const BRAND = 'VS INTERACTIVE';
 const VIDEO_SRC =
   'https://d8j0ntlcm91z4.cloudfront.net/user_38xzZboKViGWJOttwIXH07lWA1P/hf_20260717_120352_eb988725-1351-43b3-8095-16e4a1005e3d.mp4';
 
@@ -68,7 +68,7 @@ export default function App() {
           className="relative z-10 flex items-center justify-between px-6 md:px-10 pt-6 md:pt-8"
         >
           <a
-            href="/"
+            href="./"
             aria-label={`${BRAND} home`}
             title={`${BRAND} home`}
             className="anim-stagger flex flex-col items-center"
@@ -81,19 +81,32 @@ export default function App() {
           </a>
 
           <div className="anim-stagger flex items-center gap-3" style={delay(0.2)}>
-            <a
-              href="/services"
-              title="View our web development and IT services"
-              className="hidden md:block px-5 py-2.5 text-white text-sm hover:bg-white/10 btn-cut-border"
-            >
-              <span>Services</span>
-            </a>
+            <div className="hidden xl:flex items-center gap-4 text-white/85 text-xs">
+              <a href="./about-us.html" className="hover:text-white">About</a>
+              <a href="./services.html" className="hover:text-white">Services</a>
+              <a href="./portfolio.html" className="hover:text-white">Portfolio</a>
+              <a href="./pricing.html" className="hover:text-white">Pricing</a>
+              <a href="./testimonials.html" className="hover:text-white">Testimonials</a>
+              <a href="./faq.html" className="hover:text-white">FAQ</a>
+            </div>
+            <details className="relative xl:hidden">
+              <summary className="list-none cursor-pointer border border-white/40 px-4 py-2.5 text-white text-xs">Menu +</summary>
+              <div className="absolute right-0 top-12 z-30 min-w-48 border border-white/20 bg-black/95 p-2 shadow-2xl flex flex-col gap-1">
+                <a href="./about-us.html" className="px-3 py-2 text-white text-xs hover:bg-white/10">About Us</a>
+                <a href="./services.html" className="px-3 py-2 text-white text-xs hover:bg-white/10">Our Services</a>
+                <a href="./portfolio.html" className="px-3 py-2 text-white text-xs hover:bg-white/10">Portfolio</a>
+                <a href="./pricing.html" className="px-3 py-2 text-white text-xs hover:bg-white/10">Pricing</a>
+                <a href="./testimonials.html" className="px-3 py-2 text-white text-xs hover:bg-white/10">Testimonials</a>
+                <a href="./faq.html" className="px-3 py-2 text-white text-xs hover:bg-white/10">FAQ</a>
+                <a href="./contact.html" className="px-3 py-2 text-white text-xs hover:bg-white/10">Contact Us</a>
+              </div>
+            </details>
             <a
               href="./contact.html"
               title="Contact VS Interactive"
-              className="hidden md:block px-5 py-2.5 bg-white text-black text-sm hover:bg-white/90 btn-cut"
+              className="hidden sm:block px-5 py-2.5 bg-white text-black text-sm hover:bg-white/90 btn-cut"
             >
-              Contact Us
+              Contact
             </a>
           </div>
         </nav>
@@ -148,7 +161,7 @@ export default function App() {
             <div className="anim-stagger flex flex-col items-center gap-8 md:gap-24" style={delay(0.85)}>
               <h2 className="text-white text-2xl md:text-3xl font-medium">Web &amp; IT Services</h2>
               <a
-                href="./contact.html"
+                href="./start-a-project.html"
                 title="Start your website or IT project with VS Interactive"
                 className="w-full max-w-[280px] py-3.5 bg-white flex items-center justify-center gap-2 text-black hover:bg-white/90 transition-colors group btn-cut"
               >
