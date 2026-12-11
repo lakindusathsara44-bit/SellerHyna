@@ -88,7 +88,7 @@ export default function App() {
               <a href="./pricing.html" className="hover:text-white">Pricing</a>
               <a href="./testimonials.html" className="hover:text-white">Testimonials</a>
               <a href="./faq.html" className="hover:text-white">FAQ</a>
-              <a href="./home2.html" className="hover:text-white">Home 2</a>
+              <a href="./home2/" className="hover:text-white">Home 2</a>
             </div>
             <details className="relative xl:hidden">
               <summary className="list-none cursor-pointer border border-white/40 px-4 py-2.5 text-white text-xs">Menu +</summary>
@@ -99,7 +99,7 @@ export default function App() {
                 <a href="./pricing.html" className="px-3 py-2 text-white text-xs hover:bg-white/10">Pricing</a>
                 <a href="./testimonials.html" className="px-3 py-2 text-white text-xs hover:bg-white/10">Testimonials</a>
                 <a href="./faq.html" className="px-3 py-2 text-white text-xs hover:bg-white/10">FAQ</a>
-                <a href="./home2.html" className="px-3 py-2 text-white text-xs hover:bg-white/10">Home 2</a>
+                <a href="./home2/" className="px-3 py-2 text-white text-xs hover:bg-white/10">Home 2</a>
                 <a href="./contact.html" className="px-3 py-2 text-white text-xs hover:bg-white/10">Contact Us</a>
               </div>
             </details>

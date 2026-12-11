@@ -56,11 +56,13 @@ body {
   to   { opacity: 1; }
 }
 .anim-stagger {
-  opacity: 0;
+  /* Keep content visible if an animation is delayed, unsupported, or interrupted. */
+  opacity: 1;
   animation: fadeUp 0.8s cubic-bezier(0.16, 1, 0.3, 1) forwards;
 }
 .anim-fade {
-  opacity: 0;
+  /* The background video must never hide the page when animation is unavailable. */
+  opacity: 1;
   animation: fadeIn 1s cubic-bezier(0.16, 1, 0.3, 1) forwards;
 }
 
