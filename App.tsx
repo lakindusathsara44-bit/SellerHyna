@@ -89,7 +89,7 @@ export default function App() {
               <span>Services</span>
             </a>
             <a
-              href="/contact"
+              href="./contact.html"
               title="Contact VS Interactive"
               className="hidden md:block px-5 py-2.5 bg-white text-black text-sm hover:bg-white/90 btn-cut"
             >
@@ -148,7 +148,7 @@ export default function App() {
             <div className="anim-stagger flex flex-col items-center gap-8 md:gap-24" style={delay(0.85)}>
               <h2 className="text-white text-2xl md:text-3xl font-medium">Web &amp; IT Services</h2>
               <a
-                href="/contact"
+                href="./contact.html"
                 title="Start your website or IT project with VS Interactive"
                 className="w-full max-w-[280px] py-3.5 bg-white flex items-center justify-center gap-2 text-black hover:bg-white/90 transition-colors group btn-cut"
               >
