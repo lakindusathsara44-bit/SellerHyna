@@ -65,7 +65,7 @@ export default function App() {
         {/* Navbar */}
         <nav
           aria-label="Primary"
-          className="relative z-10 flex items-center justify-between px-6 md:px-10 pt-6 md:pt-8"
+          className="relative z-50 flex items-center justify-between gap-3 px-4 sm:px-6 md:px-10 pt-6 md:pt-8"
         >
           <a
             href="./"
@@ -104,7 +104,7 @@ export default function App() {
             <a
               href="./contact.html"
               title="Contact VS Interactive"
-              className="hidden sm:block px-5 py-2.5 bg-white text-black text-sm hover:bg-white/90 btn-cut"
+              className="block shrink-0 whitespace-nowrap px-3 sm:px-5 py-2.5 bg-white text-black text-xs sm:text-sm hover:bg-white/90 btn-cut"
             >
               Contact
             </a>
@@ -112,7 +112,7 @@ export default function App() {
         </nav>
 
         {/* Main content */}
-        <main className="relative z-10 flex-1 flex flex-col justify-between px-6 md:px-10 pb-8 md:pb-10">
+        <main className="relative z-10 flex-1 flex flex-col justify-between px-4 sm:px-6 md:px-10 pb-8 md:pb-10">
           <div className="flex-1 flex items-center relative">
             <aside
               className="anim-stagger hidden lg:flex flex-col gap-6 absolute left-0 top-[18%]"
