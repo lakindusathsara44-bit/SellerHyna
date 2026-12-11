@@ -16,3 +16,89 @@
 .page-motion .site-footer{animation:homePageFadeUp .8s var(--ease) .7s both}
 .panel,.quote-card,.price-note,.contact{will-change:transform}
 @media(prefers-reduced-motion:reduce){.page-motion .site-header,.page-motion .page-main>.reveal:first-child .eyebrow,.page-motion .page-main>.reveal:first-child .hero-title,.page-motion .page-main>.reveal:first-child .hero-copy,.page-motion .page-main>.reveal:first-child .hero-actions,.page-motion .page-main>.ambient:first-child .eyebrow,.page-motion .page-main>.ambient:first-child .hero-title,.page-motion .page-main>.ambient:first-child .hero-copy,.page-motion .page-main>.ambient:first-child .hero-actions,.page-motion .page-main>.section,.page-motion .site-footer{animation:none!important}}
+
+
+/* VS Interactive home-page identity: warm charcoal + amber */
+:root{
+ color-scheme:dark;
+ --bg:#0D0D0D;
+ --panel:#15110D;
+ --line:rgba(240,162,76,.22);
+ --muted:#ADADAD;
+ --white:#fff;
+ --amber:#F0A24C;
+ --amber-soft:#E0A165;
+ --ease:cubic-bezier(.16,1,.3,1);
+}
+html,body{background-color:var(--bg);color:var(--white)}
+body{
+ background:
+  radial-gradient(65% 38% at 88% 0%,rgba(240,162,76,.10),transparent 72%),
+  radial-gradient(45% 30% at 0% 75%,rgba(240,162,76,.035),transparent 75%),
+  var(--bg);
+}
+.site-header{border-bottom-color:rgba(240,162,76,.18)}
+.brand-mark i{background:linear-gradient(145deg,#F6D9A8,#F0A24C 58%,#9B622D);box-shadow:0 0 16px rgba(240,162,76,.16)}
+.desktop-nav{color:#BDB4AA}
+.desktop-nav a:hover,.desktop-nav a[aria-current=page]{color:var(--amber)}
+.nav-cta,.button{
+ color:#fff;
+ background:linear-gradient(180deg,#2C241D,#7A5832);
+ border:1px solid rgba(240,162,76,.48);
+ border-radius:999px;
+ clip-path:none;
+ box-shadow:inset 0 1px 0 rgba(255,255,255,.28),0 8px 28px rgba(240,162,76,.12);
+}
+.nav-cta:hover,.button:hover{
+ color:#fff;
+ background:linear-gradient(180deg,#493522,#A36D36);
+ border-color:rgba(240,162,76,.75);
+ box-shadow:0 12px 34px rgba(240,162,76,.2);
+}
+.button.secondary{background:rgba(255,255,255,.025);color:#F4E9DC;border:1px solid rgba(240,162,76,.35);box-shadow:none}
+.button.secondary:hover{background:rgba(240,162,76,.10);border-color:var(--amber)}
+.menu-mobile summary{border-color:rgba(240,162,76,.38);border-radius:999px;color:#F4E9DC}
+.mobile-links{background:#17120D;border-color:rgba(240,162,76,.25);border-radius:16px}
+.mobile-links a:hover{background:rgba(240,162,76,.10);color:var(--amber)}
+.page-main{position:relative}
+.eyebrow{color:var(--amber)}
+.eyebrow:before{background:var(--amber);opacity:.8}
+.hero-title em{color:var(--amber)}
+.hero-copy,.muted{color:#B4AAA0}
+.section{border-top-color:rgba(240,162,76,.16)}
+.section-heading p{color:#A99E93}
+.panel,.quote-card,.price-note{
+ border-color:rgba(240,162,76,.20);
+ background:
+  radial-gradient(80% 70% at 100% 0%,rgba(240,162,76,.075),transparent 70%),
+  linear-gradient(145deg,#19140F,#0E0D0C);
+ border-radius:18px;
+}
+.panel:hover,.quote-card:hover{border-color:rgba(240,162,76,.62);box-shadow:0 18px 48px rgba(0,0,0,.24),0 0 28px rgba(240,162,76,.07)}
+.panel-number,.small-label,.tag{color:var(--amber-soft)}
+.panel-icon{border-color:rgba(240,162,76,.38);color:var(--amber)}
+.project-card{background:radial-gradient(circle at 80% 12%,rgba(240,162,76,.18) 0,transparent 48%),linear-gradient(145deg,#1B1510,#0D0C0B)}
+.project-card .project-foot{border-top-color:rgba(240,162,76,.20)}
+.tag{border-color:rgba(240,162,76,.32);background:rgba(240,162,76,.045)}
+.steps .step{border-top-color:rgba(240,162,76,.18)}
+.steps .step:before{color:var(--amber)}
+.faq-list,.faq-list details{border-color:rgba(240,162,76,.22)}
+.faq-list summary:after{color:var(--amber)}
+.faq-list details[open] summary{color:var(--amber)}
+.field input,.field textarea,.field select{
+ background:#100E0C;
+ border:1px solid rgba(240,162,76,.25);
+ border-radius:12px;
+ color:#fff;
+}
+.field input:focus,.field textarea:focus,.field select:focus{
+ border-color:var(--amber);
+ box-shadow:0 0 0 3px rgba(240,162,76,.10);
+}
+.field label{color:#D0B99F}
+.form-note{color:#9C9185}
+.site-footer{border-top-color:rgba(240,162,76,.20);color:#95897D}
+.footer-links a:hover{color:var(--amber)}
+.ambient:after{border-color:rgba(240,162,76,.10);box-shadow:0 0 0 35px rgba(240,162,76,.025),0 0 0 70px rgba(240,162,76,.015)}
+::selection{background:rgba(240,162,76,.32);color:#fff}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto}}
