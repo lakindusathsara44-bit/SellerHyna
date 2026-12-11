@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="#fff" role="img" aria-label="VS Interactive logo">
+  <title>VS Interactive logo</title>
+  <path d="M8 8L120 8A112 112 0 0 1 8 120Z"/>
+  <path d="M136 120L136 8A112 112 0 0 1 248 120Z"/>
+  <path d="M120 136L120 248A112 112 0 0 1 8 136Z"/>
+  <path d="M248 248L136 248A112 112 0 0 1 248 136Z"/>
+</svg>
