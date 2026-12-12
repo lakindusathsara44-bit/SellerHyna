@@ -110,6 +110,51 @@ footer{position:relative;z-index:2;padding-top:30px}
  .hand{position:relative;top:auto!important;left:auto!important;right:auto!important;width:47%!important}
  .mark{font-size:calc(var(--u)*118)}
 }
+
+/* Responsive layout corrections: keep navigation clear and footer artwork contained. */
+.home-header{position:relative;z-index:20;background:rgba(13,13,13,.97);isolation:isolate}
+.editor{z-index:0}
+@media(max-width:1100px){
+ .home-nav-links{display:none!important}
+ .home-menu{display:block!important}
+ .home-header{min-height:72px;gap:12px;padding:0 2px}
+ .home-brand{font-size:15px}
+ .home-menu summary{padding:10px 13px;font-size:13px}
+ .home-menu-links{z-index:40}
+ .cta{padding-top:52px}
+ .bottom{
+  height:auto;min-height:0;padding:24px 0 38px;
+  display:flex;flex-direction:column;align-items:center;gap:12px;overflow:hidden
+ }
+ .bottom .center{
+  position:relative;left:auto;top:auto;transform:none;
+  margin:0;text-align:center;order:0
+ }
+ .bottom .hands{
+  display:flex!important;position:relative;width:100%;margin:0;
+  justify-content:space-between;align-items:center;gap:8px;order:1
+ }
+ .bottom .hand{
+  position:relative!important;inset:auto!important;top:auto!important;
+  left:auto!important;right:auto!important;width:48%!important;
+  max-width:280px;height:auto;max-height:180px;object-fit:contain
+ }
+ .bottom .mark{
+  position:relative;left:auto;bottom:auto;transform:none;
+  width:100%;white-space:normal;text-align:center;
+  font-size:clamp(34px,8vw,72px);line-height:1.05;order:2;
+  overflow-wrap:anywhere
+ }
+}
+@media(max-width:480px){
+ .home-header{min-height:66px}
+ .home-brand{font-size:13px}
+ .home-brand svg{width:26px;height:26px}
+ .home-menu summary{padding:9px 11px}
+ .bottom .hand{max-height:135px}
+ .bottom .mark{font-size:clamp(30px,8vw,42px)}
+}
+
 </style>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://lakindusathsara44-bit.github.io/SellerHyna/#organization","name":"VS Interactive","url":"https://lakindusathsara44-bit.github.io/SellerHyna/","description":"VS Interactive builds websites and web systems designed around the way you work."},{"@type":"WebSite","@id":"https://lakindusathsara44-bit.github.io/SellerHyna/#website","name":"VS Interactive","url":"https://lakindusathsara44-bit.github.io/SellerHyna/","publisher":{"@id":"https://lakindusathsara44-bit.github.io/SellerHyna/#organization"}}]}
